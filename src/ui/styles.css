@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --grid-color: rgba(34,211,238,.12);
+}
+
+body {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(transparent 0, transparent 23px, var(--grid-color) 24px),
+    linear-gradient(90deg, transparent 0, transparent 23px, var(--grid-color) 24px);
+  background-size: 24px 24px, 24px 24px;
+}
+
+.cyber-card {
+  @apply bg-slate-900/60 border border-cyan-300/30 rounded-xl backdrop-blur-md shadow-lg;
+  position: relative;
+  overflow: hidden;
+}
+.cyber-card::before{
+  content: "";
+  position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(600px 120px at var(--glow-x, 10%) -10%, rgba(56,189,248,.12), transparent 60%);
+}
+
+.btn-primary {
+  @apply px-4 py-2 rounded-md bg-cyan-400 text-black transition;
+  box-shadow: 0 0 0 0 rgba(34,211,238, .7);
+  animation: pulse 2.2s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(34,211,238,.5) }
+  70% { box-shadow: 0 0 0 16px rgba(34,211,238,0) }
+  100% { box-shadow: 0 0 0 0 rgba(34,211,238,0) }
+}

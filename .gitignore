@@ -1,0 +1,84 @@
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build
+dist/
+build/
+.eggs/
+*.egg-info/
+
+# Testing / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+coverage.xml
+
+# Local python packages dir (PEP 582)
+__pypackages__/
+
+
+# ----- Node / Frontend -----
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+.yarn/cache/
+.yarn/install-state.gz
+.yarnrc.yml
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Vite / bundler outputs
+web/dist/
+web/web/dist/
+.cache/
+.parcel-cache/
+.turbo/
+
+
+# ----- Environment & Secrets -----
+# Prevent accidental commits of secrets [[do not remove]]
+.env
+.env.*
+!.env.example
+
+
+# ----- Databases -----
+*.db
+bazi_app.db
+
+
+# ----- OS / Editor junk -----
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+
+# ----- Temporary files -----
+*.tmp
+*.swp
+*.swo
+~$*
+
+
